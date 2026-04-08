@@ -1,0 +1,25 @@
+{
+  "overview": "ElectroMart India is a premium electronics shopping website with an Apple / OnePlus-style dark glassmorphism design. Browse 50+ products across 7 categories with smooth animations, then order instantly via WhatsApp or phone.",
+  "features": [
+    "50+ products across Smartphones, Laptops, Earbuds, Smart Watches, Home Appliances, Accessories, Gaming Gadgets",
+    "Animated hero banner carousel with parallax scrolling",
+    "Infinite scroll product grid with fade-in and slide-in animations",
+    "Dark glassmorphism design with gradient buttons and glow effects",
+    "Product detail pages with specs, pricing, discount badges",
+    "WhatsApp and phone order integration with order instruction popup",
+    "Trust section with soft glow icon animations",
+    "Skeleton loading placeholders for smooth UX"
+  ],
+  "category": "e-commerce",
+  "tags": [
+    "electronics",
+    "ecommerce",
+    "dark-mode",
+    "glassmorphism",
+    "whatsapp",
+    "india",
+    "premium",
+    "animations"
+  ],
+  "last_updated": "2026-04-08T18:38:53.976Z"
+}

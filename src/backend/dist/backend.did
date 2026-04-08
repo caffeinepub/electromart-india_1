@@ -1,0 +1,35 @@
+type Spec = 
+ record {
+   key: text;
+   value: text;
+ };
+type ProductsPage = 
+ record {
+   products: vec Product;
+   total: nat;
+ };
+type Product = 
+ record {
+   badge: opt text;
+   category: text;
+   description: text;
+   discountPercent: nat;
+   id: nat;
+   imageUrl: text;
+   name: text;
+   originalPrice: nat;
+   price: nat;
+   specs: vec Spec;
+ };
+type Category = 
+ record {
+   icon: text;
+   id: text;
+   name: text;
+ };
+service : {
+  getCategories: () -> (vec Category) query;
+  getProduct: (id: nat) -> (opt Product) query;
+  getProducts: (page: nat, pageSize: nat, category: opt text) ->
+   (ProductsPage) query;
+}

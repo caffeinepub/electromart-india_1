@@ -1,0 +1,32 @@
+// Version: 1.0.0
+type Category__628227292 = {icon : Text; id : Text; name : Text};
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Product__782792486 =
+  {
+    badge : ?Text;
+    category : Text;
+    description : Text;
+    discountPercent : Nat;
+    id : Nat;
+    imageUrl : Text;
+    name : Text;
+    originalPrice : Nat;
+    price : Nat;
+    specs : [Spec__94682633]
+  };
+type Spec__94682633 = {key : Text; value : Text};
+actor {
+  stable categories :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Category__628227292]];
+      var elementIndex : Nat__490723111
+    };
+  stable products :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Product__782792486]];
+      var elementIndex : Nat__490723111
+    }
+};
